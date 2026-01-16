@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-secondary text-text-primary min-h-screen;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-bg-glass backdrop-blur-md border border-white/20 rounded-2xl;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-primary bg-clip-text text-transparent;
+  }
+  
+  .btn-gradient {
+    @apply bg-gradient-primary text-white px-6 py-3 rounded-xl font-semibold cursor-pointer transition-all duration-250 shadow-lg hover:shadow-glow-primary hover:-translate-y-0.5;
+  }
+  
+  .card-gradient {
+    @apply bg-gradient-dark border border-white/10 rounded-2xl p-6 shadow-lg transition-all duration-250 hover:shadow-purple hover:-translate-y-1;
+  }
+  
+  .input-glass {
+    @apply bg-bg-glass backdrop-blur-md border border-white/20 rounded-xl px-4 py-3 text-text-primary placeholder-text-muted transition-all duration-250 focus:border-primary-500 focus:shadow-glow focus:outline-none;
+  }
+  
+  .nav-item {
+    @apply text-text-secondary hover:text-primary-500 transition-colors duration-200 cursor-pointer;
+  }
+  
+  .section-title {
+    @apply text-3xl font-bold gradient-text mb-6;
+  }
+  
+  .crypto-card {
+    @apply card-gradient hover:shadow-glow-accent;
+  }
+  
+  .web3-button {
+    @apply btn-gradient hover:shadow-glow-secondary;
+  }
+}
